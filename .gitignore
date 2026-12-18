@@ -1,0 +1,9 @@
+# Local PostgreSQL data, logs, and socket
+.pg/
+
+# Advent of Code asks participants not to publish personal puzzle inputs
+**/input.txt
+
+# Direnv / editor / OS
+.direnv/
+.DS_Store
