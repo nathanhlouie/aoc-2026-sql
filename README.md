@@ -13,9 +13,9 @@ pg-stop
 pg-reset
 
 # Run solutions
-psql -f day00/answer.sql
+psql -f day01/answer.sql
 
 # Format / lint
-sqlfluff lint day00/answer.sql
-sqlfluff format day00/answer.sql
+sqlfluff lint day01/answer.sql
+sqlfluff format day01/answer.sql
 ```
